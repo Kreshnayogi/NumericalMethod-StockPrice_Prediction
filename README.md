@@ -135,4 +135,4 @@ The historical dataset is provided locally as [`Microsoft Dataset.csv`](Microsof
 
 ## 👤 Author
 
-* **Kreshnayogi Dava Berliansyach** (22/496686/PA/21352) — Universitas Gadjah Mada (UGM)
+* **Kreshnayogi Dava Berliansyach**
