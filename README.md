@@ -1,6 +1,6 @@
 # Stock Price Curve Fitting: From-Scratch Linear vs. Quadratic Regression
 
-A numerical methods benchmark implementing **Linear Regression** and **Quadratic Regression** from scratch in NumPy—without high-level ML estimators—to model 38 years of historical Microsoft (`MSFT`) adjusted closing prices (**9,632** trading days, `1986-03-13` to `2024-05-31`). Replacing a first-order line with a second-order Normal Equations polynomial fit increased holdout **R² from 49.7% to 78.1%** and cut testing **MSE by 56.4%** (`3,601.11 → 1,568.58`).
+A numerical methods benchmark implementing **Linear Regression** and **Quadratic Regression** from scratch in NumPy to model 38 years of historical Microsoft (`MSFT`) adjusted closing prices (**9,632** trading days, `1986-03-13` to `2024-05-31`). Replacing a first-order line with a second-order Normal Equations polynomial fit increased holdout **R² from 49.7% to 78.1%** and cut testing **MSE by 56.4%** (`3,601.11 → 1,568.58`).
 
 ## Regression Fits
 
