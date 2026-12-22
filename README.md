@@ -10,18 +10,19 @@ A numerical methods benchmark implementing **Linear Regression** and **Quadratic
 
 ## Approach
 
-- **Feature Mapping & Split:** Converts trading dates to continuous integer ordinals (`pd.Timestamp.toordinal`) to predict `Adj Close`, evaluated on a 70/30 holdout split (`random_state=1`, **6,742** train / **2,890** test rows).
-- **Linear OLS Solver:** Computes slope ($m$) and intercept ($c$) for $\hat{y} = mx + c$ directly from closed-form summation formulas:
+**Feature Mapping & Split:** Converts trading dates to continuous integer ordinals (`pd.Timestamp.toordinal`) to predict `Adj Close`, evaluated on a 70/30 holdout split (`random_state=1`, **6,742** train / **2,890** test rows).
 
-  ```math
-  m = \frac{\sum (x_i - \bar{x})(y_i - \bar{y})}{\sum (x_i - \bar{x})^2}, \quad c = \bar{y} - m\bar{x}
-  ```
+**Linear OLS Solver:** Computes slope ($m$) and intercept ($c$) for $\hat{y} = mx + c$ directly from closed-form summation formulas:
 
-- **Quadratic Normal Equations Solver:** Constructs the quadratic design matrix $X = [x^2, x, 1]$ and solves for $[a, b, c]^T$ in $\hat{y} = ax^2 + bx + c$ directly via the Normal Equations:
+$$
+m = \frac{\sum (x_i - \bar{x})(y_i - \bar{y})}{\sum (x_i - \bar{x})^2}, \quad c = \bar{y} - m\bar{x}
+$$
 
-  ```math
-  \beta = (X^T X)^{-1} X^T y
-  ```
+**Quadratic Normal Equations Solver:** Constructs the quadratic design matrix $X = [x^2, x, 1]$ and solves for $[a, b, c]^T$ in $\hat{y} = ax^2 + bx + c$ directly via the Normal Equations:
+
+$$
+\beta = (X^T X)^{-1} X^T y
+$$
 
 ## Results
 
